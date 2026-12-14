@@ -1540,7 +1540,6 @@ int main()
     probar("un solo nodo   ", {10}, 10);                       // esperado: 1 0 VACIA
 }
 */
-
 /*
 #include <iostream>
 #include <queue>
